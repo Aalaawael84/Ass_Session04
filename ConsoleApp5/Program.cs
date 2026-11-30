@@ -51,6 +51,23 @@
         //prices = new double[] { 10.0, 12.5, 15.0 };
         //}
         #endregion
+
+        #region Question 9 
+
+        //static bool TryGetPrice(string title, out double price)
+        //{
+            //if (title == "Clean Code")
+            //{
+                //price = 25.5;
+                //return true;
+            //}
+            //else
+            //{
+                //price = 0;
+                //return false;
+            //}
+        //}
+        #endregion
         static void Main(string[] args)
         {
 
@@ -126,6 +143,19 @@
 
             #endregion
 
+
+            #region Question 9
+
+            //double price;
+
+            //bool found = TryGetPrice("Clean Code", out price);
+
+            //if (found == true)
+            //{
+                //Console.WriteLine(price);
+            //}
+
+            #endregion
         }
     }
 }
