@@ -13,9 +13,17 @@
 
         //static void PrintBookTitle(string title)
         //{
-            //Console.WriteLine("Book title: " + title);
+        //Console.WriteLine("Book title: " + title);
         //}
 
+        #endregion
+
+        #region Question 5 
+
+        //static void AddBonusPages(int pages)
+        //{
+            //pages = pages + 50;
+        //}
         #endregion
         static void Main(string[] args)
         {
@@ -43,6 +51,18 @@
             #region Question 4
 
             //PrintBookTitle("Clean Code");
+
+            #endregion
+
+            #region Question 5
+
+            //int pages = 400;
+
+            //AddBonusPages(pages);
+
+            //Console.WriteLine(pages);
+
+            // Because pages is passed by value.
 
             #endregion
         }
