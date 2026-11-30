@@ -73,9 +73,21 @@
 
         //static void PrintBookInfo(string title, int pages = 300)
         //{
-            //Console.WriteLine("Book title: " + title);
-            //Console.WriteLine("Pages: " + pages);
+        //Console.WriteLine("Book title: " + title);
+        //Console.WriteLine("Pages: " + pages);
         //}
+        #endregion
+
+        #region Question 12 
+
+        //static void PrintAllTitles(params string[] titles)
+        //{
+            //for (int i = 0; i < titles.Length; i++)
+            //{
+                //Console.WriteLine(titles[i]);
+            //}
+        //}
+
         #endregion
         static void Main(string[] args)
         {
@@ -177,6 +189,12 @@
             #region Question 11
 
             //PrintBookInfo(pages: 500, title: "Clean Code");
+
+            #endregion
+
+            #region Question 12
+
+            //PrintAllTitles("Clean Code", "C# Basics", "Java Basics");
 
             #endregion
         }
