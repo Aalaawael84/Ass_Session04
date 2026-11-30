@@ -22,8 +22,17 @@
 
         //static void AddBonusPages(int pages)
         //{
-            //pages = pages + 50;
+        //pages = pages + 50;
         //}
+        #endregion
+
+        #region Question 6 
+
+        //static void ApplyDiscount(double[] prices)
+        //{
+            //prices[0] = prices[0] - 5;
+        //}
+
         #endregion
         static void Main(string[] args)
         {
@@ -63,6 +72,18 @@
             //Console.WriteLine(pages);
 
             // Because pages is passed by value.
+
+            #endregion
+
+            #region Question 6
+
+            //double[] prices2 = { 25.5, 40.0 };
+
+            //ApplyDiscount(prices2);
+
+            //Console.WriteLine(prices2[0]);
+
+            // Because the array is a reference type.
 
             #endregion
         }
