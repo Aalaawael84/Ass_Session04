@@ -8,6 +8,15 @@
         //Console.WriteLine("Welcome to the Library!");
         //}
         #endregion
+
+        #region Question 4 Method
+
+        //static void PrintBookTitle(string title)
+        //{
+            //Console.WriteLine("Book title: " + title);
+        //}
+
+        #endregion
         static void Main(string[] args)
         {
 
@@ -31,6 +40,11 @@
 
             #endregion
 
+            #region Question 4
+
+            //PrintBookTitle("Clean Code");
+
+            #endregion
         }
     }
 }
