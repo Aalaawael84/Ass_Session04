@@ -30,7 +30,16 @@
 
         //static void ApplyDiscount(double[] prices)
         //{
-            //prices[0] = prices[0] - 5;
+        //prices[0] = prices[0] - 5;
+        //}
+
+        #endregion
+
+        #region Question 7 
+
+        //static void AddBonusPagesByRef(ref int pages)
+        //{
+            //pages = pages + 50;
         //}
 
         #endregion
@@ -84,6 +93,18 @@
             //Console.WriteLine(prices2[0]);
 
             // Because the array is a reference type.
+
+            #endregion
+
+            #region Question 7
+
+            //int pages2 = 400;
+
+            //AddBonusPagesByRef(ref pages2);
+
+            //Console.WriteLine(pages2);
+
+            // Because ref changes the original variable.
 
             #endregion
         }
