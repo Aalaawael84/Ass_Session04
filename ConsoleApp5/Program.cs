@@ -39,9 +39,17 @@
 
         //static void AddBonusPagesByRef(ref int pages)
         //{
-            //pages = pages + 50;
+        //pages = pages + 50;
         //}
 
+        #endregion
+
+        #region Question 8 
+
+        //static void ReplaceArray(ref double[] prices)
+        //{
+        //prices = new double[] { 10.0, 12.5, 15.0 };
+        //}
         #endregion
         static void Main(string[] args)
         {
@@ -107,6 +115,17 @@
             // Because ref changes the original variable.
 
             #endregion
+
+            #region Question 8
+
+            //double[] prices3 = { 25.5, 40.0 };
+
+            //ReplaceArray(ref prices3);
+
+            //Console.WriteLine(prices3.Length);
+
+            #endregion
+
         }
     }
 }
