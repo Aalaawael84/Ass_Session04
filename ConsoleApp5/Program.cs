@@ -56,16 +56,25 @@
 
         //static bool TryGetPrice(string title, out double price)
         //{
-            //if (title == "Clean Code")
-            //{
-                //price = 25.5;
-                //return true;
-            //}
-            //else
-            //{
-                //price = 0;
-                //return false;
-            //}
+        //if (title == "Clean Code")
+        //{
+        //price = 25.5;
+        //return true;
+        //}
+        //else
+        //{
+        //price = 0;
+        //return false;
+        //}
+        //}
+        #endregion
+
+        #region Question 10
+
+        //static void PrintBookInfo(string title, int pages = 300)
+        //{
+            //Console.WriteLine("Book title: " + title);
+            //Console.WriteLine("Pages: " + pages);
         //}
         #endregion
         static void Main(string[] args)
@@ -152,8 +161,16 @@
 
             //if (found == true)
             //{
-                //Console.WriteLine(price);
+            //Console.WriteLine(price);
             //}
+
+            #endregion
+
+            #region Question 10
+
+            //PrintBookInfo("Clean Code");
+
+            //PrintBookInfo("Clean Code", 400);
 
             #endregion
         }
